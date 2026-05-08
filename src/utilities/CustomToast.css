@@ -1,0 +1,17 @@
+/* src/Components/CustomToast.css */
+.Toastify__toast--success {
+  background-color: #28a745;
+  color: #fff;
+}
+.Toastify__toast--error {
+  background-color: #dc3545;
+  color: #fff;
+}
+.Toastify__toast--info {
+  background-color: #17a2b8;
+  color: #fff;
+}
+.Toastify__toast--warning {
+  background-color: #ffc107;
+  color: #000;
+}

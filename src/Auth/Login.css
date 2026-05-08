@@ -1,0 +1,40 @@
+.login-page {
+  height: 100vh;
+  background: linear-gradient(to right, #e3f2fd, #fff);
+}
+
+.login-card {
+  width: 100%;
+  max-width: 420px;
+  border: none;
+  border-radius: 16px;
+  overflow: hidden;
+  background-color: #ffffff;
+}
+
+.login-header {
+  background: linear-gradient(to right,#0f766e,#59c2b9);
+  padding: 2rem 1rem;
+  color: #fff;
+}
+
+.logo-img {
+  height: 50px;
+}
+
+.btn-gradient {
+  background: linear-gradient(to right,#0f766e, #58b9b1);
+  border: none;
+  color: white;
+  padding: 0.6rem 1rem;
+  border-radius: 50px;
+  font-weight: bold;
+  transition: all 0.3s ease-in-out;
+}
+
+.btn-gradient:hover {
+  background: linear-gradient(to right,#0f766e, #58b9b1);
+  transform: translateY(-1px);
+  color: white;
+
+}

@@ -1,0 +1,75 @@
+/* Slide animations */
+.sidebar {
+  transition: width 0.3s ease-in-out;
+}
+
+/* Grow-down animation for submenus */
+@keyframes growDown {
+  0% {
+    transform: translateY(-10px);
+    opacity: 0;
+    max-height: 0;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+    max-height: 500px;
+  }
+}
+
+.animate-grow-down {
+  animation: growDown 0.3s ease-in-out forwards;
+  transform-origin: top center;
+}
+
+/* Hover effects */
+.menu-link {
+  transition: all 0.2s ease;
+  border-radius: 0.375rem;
+  padding: 0.75rem 1rem;
+  display: flex;
+  align-items: center;
+  color: inherit; /* Ensure text color consistency */
+}
+
+.menu-link:hover {
+  background-color: rgba(59, 130, 246, 0.1);
+  color: #3b82f6; /* Blue color on hover */
+}
+
+.menu-link.active {
+  background-color: rgba(59, 130, 246, 0.2);
+  color: #2563eb;
+  font-weight: 500;
+}
+
+/* Icon spacing and alignment */
+.menu-icon {
+  margin-right: 1rem;
+  min-width: 1.25rem;
+  text-align: center;
+}
+
+.menu-text {
+  font-weight: 500;
+}
+
+/* Submenu styling - now matches main menu */
+.list-unstyled li {
+  margin: 0.25rem 0;
+}
+
+.list-unstyled .menu-link {
+  padding: 0.5rem 1rem;
+  font-size: 0.875rem;
+  color: inherit; /* Inherits from parent */
+}
+
+/* Toggle button animation */
+.sidebar-toggle-icon {
+  transition: transform 0.3s ease;
+}
+
+.sidebar-toggle:hover .sidebar-toggle-icon {
+  transform: scale(1.1);
+}

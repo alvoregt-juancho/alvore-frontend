@@ -1,0 +1,15 @@
+/* Hide the Google Translate top banner */
+body .goog-te-banner-frame.skiptranslate {
+    display: none !important;
+}
+
+/* Remove extra top padding that Google adds */
+body {
+    top: 0px !important;
+}
+
+.VIpgJd-ZVi9od-ORHb-OEVmcd .skiptranslate {
+    visibility: none;
+    display: none;
+
+}

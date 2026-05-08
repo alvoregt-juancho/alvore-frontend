@@ -1,0 +1,34 @@
+.option-btn {
+  background-color: #f0f0f0;
+  color: #000;
+  transition: all 0.3s ease;
+  border: 1px solid #ccc;
+}
+
+.option-btn:hover {
+  background-color: #e0e0e0;
+}
+
+.option-btn.selected-success {
+  background-color: #198754 !important; /* Bootstrap success green */
+  color: #fff;
+}
+
+.option-btn.selected-danger {
+  background-color: #dc3545 !important; /* Bootstrap red */
+  color: #fff;
+}
+
+.option-btn.selected-warning {
+  background-color: #ffc107 !important; /* Bootstrap warning yellow */
+  color: #000;
+}
+
+.option-btn.selected-secondary {
+  background-color: #6c757d !important; /* Bootstrap grey */
+  color: #fff;
+}
+.signature-canvas {
+  background-color: #fff;
+  border: 1px solid #ced4da;
+}

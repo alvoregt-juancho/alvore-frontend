@@ -1,0 +1,63 @@
+[
+    { permissionName: "view_dashboard"
+    },
+    { permissionName: "create_branch"
+    },
+    { permissionName: "update_branch"
+    },
+    { permissionName: "delete_branch"
+    },
+    { permissionName: "view_branch"
+    },
+    
+    { permissionName: "create_users"
+    },
+    { permissionName: "update_users"
+    },
+    { permissionName: "delete_users"
+    },
+    { permissionName: "view_roles"
+    },
+    { permissionName: "create_roles"
+    },
+    { permissionName: "update_roles"
+    },
+    { permissionName: "delete_roles"
+    },
+    { permissionName: "view_permissions"
+    },
+    { permissionName: "create_permissions"
+    },
+    { permissionName: "update_permissions"
+    },
+    { permissionName: "delete_permissions"
+    },
+    { permissionName: "view_invoices"
+    },
+    { permissionName: "create_invoices"
+    },
+    { permissionName: "update_invoices"
+    },
+    { permissionName: "delete_invoices"
+    },
+    { permissionName: "view_payroll"
+    },
+    { permissionName: "generate_payroll"
+    },
+    { permissionName: "approve_payroll"
+    },
+    { permissionName: "view_products"
+    },
+    { permissionName: "create_products"
+    },
+    { permissionName: "update_products"
+    },
+    { permissionName: "delete_products"
+    },
+    { permissionName: "view_settings"
+    },
+    { permissionName: "update_settings"
+    },
+    { permissionName: "view_dashboard"
+    }
+]
